@@ -1,0 +1,126 @@
+.site-skin-metadata {
+  content: "==================================================
+
+  - Skin:         neos/theme_dusky-dark-purple
+  - Author:       ZerafinaCSS [https://tumblr.com/zerafinacss]
+  - Instructions: https://ao3.org/works/65849527
+  - Repository:   https://github.com/ZerafinaCSS/neos
+  - License:      MIT
+  - Updated:      2026-Aug-30 12:20 UTC
+
+  ==========================================================";
+}
+
+:root {
+  color-scheme: dark;
+  --margins-header: 1rem;
+  --margins-main: 5%;
+  --margins-narrow: 2.5%;
+  --radius-small: 0.25rem;
+  --radius-mid: 0.25rem;
+  --radius-big: 0.35rem;
+  --radius-btn: 0.25rem;
+  --radius-tag: 0.25rem;
+  --icon-content-radius: 0.25rem;
+  --icon-primary-radius: 99999px;
+  --icon-index-radius: 0.25rem;
+  --bg1: #000000;
+  --bg2: #000000;
+  --bg3: transparent;
+  --bg4: #000000;
+  --bg5: #000000;
+  --bg6: #000000;
+  --bg7: #626058;
+  --bg8: #000000;
+  --border1: #3d3c3f;
+  --border2: #000000;
+  --border3: #000000;
+  --border4: #130f0d;
+  --border-width: 1px;
+  --shadow: none;
+  --shadow-header: none;
+  --shadow-buttons: none;
+  --txt-size-main: 100%;
+  --txt-size-work: 110%;
+  --txt-header: #e2e1df;
+  --txt-header-hgl: #F2F3BA;
+  --txt-header-hgl-h1: linear-gradient(125deg, #F2F3BA, #e2e1df 120%);
+  --txt-main: #c8c8c8;
+  --txt-alt1: #e2e1df;
+  --txt-alt2: #09030C;
+  --link: #ac8175;
+  --link-hgl: #b38f3b;
+  --link-visited: #848484;
+  --link-underline: 1px solid transparent;
+  --int-btn-bg: #130C24;
+  --int-btn-border: #1B1B42;
+  --int-btn-txt: #e2e1df;
+  --int-btn-hgl-bg: linear-gradient(90deg, #000000, #99a6ff99);
+  --int-btn-hgl-txt: #F2F3BA;
+  --int-bg: #09030C;
+  --int-current-bg: #1B1B42;
+  --int-current-txt: #F2F3BA;
+  --int-disabled-bg: #130C24;
+  --int-checked: #414D9E;
+  --int-hgl: #34326887;
+  --int-hgl-bg: linear-gradient(90deg, #000000, #99a6ff99);
+  --int-hgl-txt: #F2F3BA;
+  --icon1: #41819E;
+  --icon2: #41749E;
+  --icon3: #41749E;
+  --icon4: #415A9E;
+  --icon5: #415A9E;
+  --icon6: #414D9E;
+  --icon7: #415A9E;
+  --icon8: #140F2A;
+  --icon9: #414D9E;
+  --icon-grd: none;
+  --icon-bg: #130C24;
+  --icon-id: linear-gradient(125deg, #99a6ff, #000000);
+  --icon-anon: #140F2A;
+  --icon-coll: linear-gradient(125deg, #99a6ff, #000000);
+  --icon-border1: transparent;
+  --icon-border2: #130C24;
+  --tag-default-bg: #A94C8D35;
+  --tag-fandom-bg: #415A9E;
+  --tag-warning-bg: #414D9E;
+  --tag-ship-bg: #41749E;
+  --tag-platonic-bg: #41749E;
+  --tag-character-bg: #1B1B42;
+  --tag-freeform-bg: #A94C8D35;
+  --tag-default-txt: #e2e1df;
+  --tag-fandom-txt: #F2F3BA;
+  --tag-warning-txt: #F2F3BA;
+  --tag-ship-txt: #F2F3BA;
+  --tag-platonic-txt: #F2F3BA;
+  --tag-character-txt: #F2F3BA;
+  --tag-freeform-txt: #e2e1df;
+  --tag-border: transparent;
+  --tag-hgl-bg: linear-gradient(125deg, #000000, #99a6ff);
+  --tag-hgl-txt: #F2F3BA;
+  --notice-bg: #131A2A;
+  --success-bg: #051C1A;
+  --caution-bg: #171411;
+  --alert-bg: #200811;
+  --notice-txt: #6D8DD1;
+  --success-txt: #1A9D93;
+  --caution-txt: #d09564;
+  --alert-txt: #cc6e37;
+  --header-icon: brightness(0) saturate(100%) invert(64%) sepia(35%) saturate(295%) hue-rotate(206deg) brightness(87%) contrast(86%);
+  --header-icon-hgl: brightness(0) saturate(100%) invert(40%) sepia(24%) saturate(1794%) hue-rotate(340deg) brightness(90%) contrast(86%);
+  --kudos-icon: brightness(0) saturate(100%) invert(48%) sepia(53%) saturate(3274%) hue-rotate(304deg) brightness(89%) contrast(85%);
+  --lock-icon: brightness(0) saturate(100%) invert(64%) sepia(35%) saturate(295%) hue-rotate(206deg) brightness(87%) contrast(86%);
+  --stats-icon: brightness(0) saturate(100%) invert(34%) sepia(18%) saturate(1308%) hue-rotate(244deg) brightness(89%) contrast(96%);
+  --rich-txt-content: invert(64%) sepia(35%) saturate(295%) hue-rotate(206deg) brightness(87%) contrast(86%);
+}
+
+#outer > #header::after {
+  display: block;
+  background-image: url("https://i.pinimg.com/1200x/15/ed/59/15ed59c9206c223318191c996c894b14.jpg");
+  background-repeat: repeat-x;
+  background-size: 640px;
+}
+
+img[src$="/images/skins/iconsets/default/icon_user.png"] {
+  content: url("https://zerafinacss.github.io/ao3/icons/user-visitor-02.png");
+}
