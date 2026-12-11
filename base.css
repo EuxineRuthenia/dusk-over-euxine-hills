@@ -4,7 +4,7 @@
   - Skin:         neos/base
   - Author:       ZerafinaCSS [https://tumblr.com/zerafinacss]
   - Instructions: https://ao3.org/works/65849527
-  - Repository:   https://github.com/ZerafinaCSS/neos
+  - Repository:   https://github.com/EuxineRuthenia/dusk-over-euxine-hills
   - License:      MIT
   - Updated:      2026-Nov-29 18:15 UTC
 
@@ -259,18 +259,18 @@ col.name {
   display: block;
   width: 0;
   height: 0;
-  padding: 21px;
-  background-image: url("https://i.pinimg.com/236x/a4/17/2c/a4172c0cb33dd93551c0ca882d1a44bd.jpg");
+  padding: 21px 42px 21px 21px;
+  background-image: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/logo.jpg");
   background-size: 42px;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 #header .heading a::before {
-  content: "Archive of Our Own";
+  content: " Archive of Our Own";
   display: block;
   font-weight: 400;
-  font-size: 2em;
+  font-size: 1.75em;
   color: var(--txt-header);
 }
 
@@ -388,31 +388,46 @@ col.name {
 }
 
 #header #greeting .dropdown > a[href*="/users/"] {
-  content: url("https://zerafinacss.github.io/ao3/header-icons/user-01.png");
+  content: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_user.png");
 }
 
 #header #greeting .dropdown > a[href*="/works/new"] {
-  content: url("https://zerafinacss.github.io/ao3/header-icons/new-work-01.png");
+  content: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_publish.png");
 }
 
 #header #greeting a[href*="/users/logout"] {
-  content: url("https://zerafinacss.github.io/ao3/header-icons/logout-01.png");
+  content: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_login01.png");
 }
 
 #header #greeting > ul > li > a {
   display: inline-block;
   height: var(--header-height);
-  padding-block: 10px;
+  padding-top: 6px;
   background: transparent;
-  filter: var(--header-icon);
 }
 
 #header #greeting > ul > li:is(.open,
 :hover,
-:focus) > a,
-#header #greeting > ul > li > a:is(:hover,
+:focus) > a[href*="/users/"],
+#header #greeting > ul > li > a[href*="/users/"]:is(:hover,
 :focus) {
-  filter: var(--header-icon-hgl);
+  content: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_user_hover01.png");
+}
+
+#header #greeting > ul > li:is(.open,
+:hover,
+:focus) > a[href*="/works/new"],
+#header #greeting > ul > li > a[href*="/works/new"]:is(:hover,
+:focus) {
+  content: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_publish_hover.png");
+}
+
+#header #greeting > ul > li:is(.open,
+:hover,
+:focus) > a[href*="/users/logout"],
+#header #greeting > ul > li > a[href*="/users/logout"]:is(:hover,
+:focus) {
+  content: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_logout01.png");
 }
 
 #header > nav .user {
@@ -443,21 +458,20 @@ col.name {
 }
 
 #header .search {
-  margin: 0;
+  margin: 0.2em;
 }
 
 #header li.search {
-  margin-inline: 1.25em;
+  margin-inline: 10em;
 }
 
 #header li.search::before {
   position: absolute;
-  left: 0.4em;
+  left: -3.85em;
+  padding-top: 0.85em;
   z-index: 1;
-  font-weight: 700;
-  font-size: 1.25em;
-  color: var(--link-visited);
-  content: "\002315";
+  content: url('https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_search_60px.png');
+  transform: scale(90%);
 }
 
 #header li.search form label {
@@ -465,21 +479,24 @@ col.name {
 }
 
 #header #search .text {
-  min-width: 170px;
-  max-width: 20vw;
-  margin: 0;
-  padding-left: 1.8em;
-  border: var(--border-width) solid var(--border2);
-  border-radius: var(--radius-btn);
+  min-width: 30vw;
+  max-width: 40vw;
+  min-height: 3vh;
+  max-height: 3vh;
+  margin: 0.3em 0 0 0.3em;
+  padding: 0.54em;
+  border: 7px solid transparent;
+  border-image: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/border.png") 28 round;
+  border-image-outset: 3px;
   box-shadow: none;
-  background-color: var(--int-bg);
+  background: linear-gradient(90deg, #0D0312, #08050F 120%);
   transition: width 0.15s;
 }
 
 #header #search input:focus {
   color: var(--txt-main);
-  border-color: var(--int-hgl);
-  outline: 1px solid var(--int-hgl);
+  background: linear-gradient(90deg, #0B0B0A, #0D0C0A 120%);
+  outline: 1px solid transparent;
 }
 
 #header #search .button,
@@ -1718,6 +1735,8 @@ a.cloud8 {
 .wrapper:has(> table,
 > .meta) {
   box-shadow: none;
+  border: 10px solid transparent;
+  border-image: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/border.png") 48 round;
 }
 
 dl.index dt,
@@ -1908,7 +1927,7 @@ fieldset fieldset.listbox {
 }
 
 dl.meta {
-  border: var(--border-width) solid var(--border4);
+  border: var(--border-width) solid transparent;
   border-radius: var(--radius-big);
   background-color: var(--bg5);
 }
@@ -2217,7 +2236,7 @@ div.preface {
 
 .preface h3 {
   margin-bottom: 1em;
-  border-bottom: 1.5px solid var(--border4);
+  border-bottom: 1.25px solid var(--border1);
 }
 
 .preface h3.title {
