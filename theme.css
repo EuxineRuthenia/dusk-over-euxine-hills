@@ -30,7 +30,7 @@
   --bg4: #000000;
   --bg5: #000000;
   --bg6: #000000;
-  --bg7: #626058;
+  --bg7: #3f3c3b;
   --bg8: #000000;
   --border1: #3d3c3f;
   --border2: #000000;
@@ -40,7 +40,7 @@
   --shadow: none;
   --shadow-header: none;
   --shadow-buttons: none;
-  --txt-size-main: 100%;
+  --txt-size-main: 110%;
   --txt-size-work: 110%;
   --txt-header: #e2e1df;
   --txt-header-hgl: #F2F3BA;
@@ -48,16 +48,16 @@
   --txt-main: #c8c8c8;
   --txt-alt1: #e2e1df;
   --txt-alt2: #09030C;
-  --link: #ac8175;
-  --link-hgl: #b38f3b;
+  --link: #b89583;
+  --link-hgl: #FFD9A7;
   --link-visited: #848484;
   --link-underline: 1px solid transparent;
-  --int-btn-bg: #130C24;
+  --int-btn-bg: #14051A;
   --int-btn-border: #1B1B42;
   --int-btn-txt: #e2e1df;
   --int-btn-hgl-bg: linear-gradient(90deg, #000000, #99a6ff99);
   --int-btn-hgl-txt: #F2F3BA;
-  --int-bg: #09030C;
+  --int-bg: #100B12;
   --int-current-bg: #1B1B42;
   --int-current-txt: #F2F3BA;
   --int-disabled-bg: #130C24;
@@ -101,11 +101,11 @@
   --notice-bg: #131A2A;
   --success-bg: #051C1A;
   --caution-bg: #171411;
-  --alert-bg: #200811;
+  --alert-bg: #5B2F40;
   --notice-txt: #6D8DD1;
   --success-txt: #1A9D93;
-  --caution-txt: #d09564;
-  --alert-txt: #cc6e37;
+  --caution-txt: #ffa962;
+  --alert-txt: #FFFAAA;
   --header-icon: brightness(0) saturate(100%) invert(64%) sepia(35%) saturate(295%) hue-rotate(206deg) brightness(87%) contrast(86%);
   --header-icon-hgl: brightness(0) saturate(100%) invert(40%) sepia(24%) saturate(1794%) hue-rotate(340deg) brightness(90%) contrast(86%);
   --kudos-icon: brightness(0) saturate(100%) invert(48%) sepia(53%) saturate(3274%) hue-rotate(304deg) brightness(89%) contrast(85%);
@@ -116,11 +116,11 @@
 
 #outer > #header::after {
   display: block;
-  background-image: url("https://i.pinimg.com/1200x/15/ed/59/15ed59c9206c223318191c996c894b14.jpg");
+  background-image: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/banner.jpg");
   background-repeat: repeat-x;
   background-size: 640px;
 }
 
 img[src$="/images/skins/iconsets/default/icon_user.png"] {
-  content: url("https://zerafinacss.github.io/ao3/icons/user-visitor-02.png");
+  content: url("https://raw.githubusercontent.com/EuxineRuthenia/dusk-over-euxine-hills/refs/heads/main/icon_user_hover01.png");
 }
